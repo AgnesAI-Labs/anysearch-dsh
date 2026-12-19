@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "@anysearch/anysearch-dsh",
+  "version": "0.2.0",
+  "canonicalId": "npm:@anysearch/anysearch-dsh@0.2.0",
+  "originRepo": "anysearch-team/anysearch-dsh",
+  "sourceDigest": "sha256:c608cceba62b5745d400259ce165b2c2daea12d743523cdbd7e9925f4f94a261",
+  "candidateDigest": "sha256:ad2740ab3f9c41ec3db33a9819c65c8a5226c2963336448bafd4ed52459fb42e",
+  "updatedAt": "2026-12-19T03:39:44.708Z"
+}

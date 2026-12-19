@@ -1,0 +1,63 @@
+{
+  "name": "@anysearch/anysearch-dsh",
+  "version": "0.2.0",
+  "description": "AnySearch web search, vertical search, batch search, and cleaned URL extraction as AGH read-only tools",
+  "keywords": [
+    "anysearch",
+    "agh",
+    "agh-plugin",
+    "web-search",
+    "web-fetch"
+  ],
+  "homepage": "https://github.com/anysearch-team/anysearch-dsh#readme",
+  "bugs": {
+    "url": "https://github.com/anysearch-team/anysearch-dsh/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anysearch-team/anysearch-dsh.git"
+  },
+  "license": "MIT",
+  "author": "AnySearch Team",
+  "type": "module",
+  "icon": "./icon.svg",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "metadata": {
+          "displayName": "AnySearch",
+          "summary": "Real-time web, vertical, and batch search plus cleaned URL extraction through AnySearch.",
+          "description": "Registers four read-only tools that call the public AnySearch HTTP API: anysearch_capabilities, anysearch_search, anysearch_batch_search, and anysearch_extract. Anonymous access uses a limited free quota; set ANYSEARCH_API_KEY for higher quota.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "AnySearch 搜索",
+              "summary": "通过 AnySearch 提供实时网页、垂类、批量搜索与网页正文提取。"
+            },
+            "en": {
+              "displayName": "AnySearch",
+              "summary": "Real-time web, vertical, and batch search plus cleaned URL extraction through AnySearch."
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool"
+    ]
+  }
+}
